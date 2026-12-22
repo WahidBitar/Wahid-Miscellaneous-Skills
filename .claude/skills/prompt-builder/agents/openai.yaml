@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prompt builder"
+  short_description: "Turn changing ideas into one concise prompt, with launch advice"
+
+policy:
+  allow_implicit_invocation: false
